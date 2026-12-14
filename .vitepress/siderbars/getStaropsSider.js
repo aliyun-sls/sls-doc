@@ -19,12 +19,14 @@ function getSidebar() {
       text: '集成扩展',
       collapsed: true,
       items: [
+        { text: '数字员工组织与权限配置', link: '/starops/practices/02-integration/permission-four-layer-defense/article' },
         { text: '把自建 DevOps 系统接进 STAROps', link: '/starops/practices/02-integration/devops-system-integration/article' },
         { text: '使用环境代理排查内网应用及其依赖', link: '/starops/practices/02-integration/intranet-deep-investigation/article' },
         { text: '把应用异常追到本地代码与配置', link: '/starops/practices/02-integration/local-code-root-cause/article' },
         { text: '把数字员工接进 IM 协作工具', link: '/starops/practices/02-integration/im-integration/article' },
         { text: '将巡检报告交付至企微文档', link: '/starops/practices/02-integration/wecom-report-delivery/article' },
         { text: '跨账号统一建模与问题排查', link: '/starops/practices/02-integration/cross-account-access/article' },
+        { text: '把 STAROps 接入 Agent 工作台', link: '/starops/practices/02-integration/workbuddy-user-installation/article' },
       ],
     },
     {
