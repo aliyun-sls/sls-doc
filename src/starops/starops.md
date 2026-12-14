@@ -36,7 +36,7 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
   </button>
   <button class="sls-starops-scene-card" type="button" data-group="integration" aria-pressed="false">
     <span class="sls-starops-scene-card__title">集成扩展</span>
-    <span class="sls-starops-scene-card__desc">把自建系统、内网服务、本地代码接进来。先判断通道成不成立，再拿它换取数对象，接出去和跨账号的边界放在最后去确认。</span>
+    <span class="sls-starops-scene-card__desc">先建立数字员工组织与权限边界，再把自建系统、内网服务和本地代码接进来，逐步接出去到 IM、跨账号与 Agent 工作台。</span>
     <span class="sls-starops-scene-card__cta">查看实践</span>
   </button>
   <button class="sls-starops-scene-card" type="button" data-group="keypoint" aria-pressed="false">
@@ -117,6 +117,11 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
     </div>
   </div>
   <div class="sls-starops-grid sls-starops-grid--three">
+    <a class="sls-starops-card" href="/doc/starops/practices/02-integration/permission-four-layer-defense/article.html">
+      <h3 class="sls-starops-card__title">数字员工组织与权限配置</h3>
+      <p class="sls-starops-card__desc">不预设员工数量，从安全隔离、排障链路、专业能力及维护成本决定拓扑，并用四层权限把边界落实到每次调用。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
     <a class="sls-starops-card" href="/doc/starops/practices/02-integration/devops-system-integration/article.html">
       <h3 class="sls-starops-card__title">把自建 DevOps 系统接进 STAROps</h3>
       <p class="sls-starops-card__desc">自建 GitLab、Jenkins、Argo CD 里谁改的代码、发到哪个版本，不用切系统就能问。环境代理执行客户机上已登录的 CLI，输出进证据链，仓库与流水线自动建模进 UModel。</p>
@@ -145,6 +150,11 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
     <a class="sls-starops-card" href="/doc/starops/practices/02-integration/cross-account-access/article.html">
       <h3 class="sls-starops-card__title">跨账号统一建模与问题排查</h3>
       <p class="sls-starops-card__desc">通过跨账号角色把多个业务账号接进同一名数字员工，自动建模成统一 UModel，围绕业务问题直接提问与联合排查。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
+    <a class="sls-starops-card" href="/doc/starops/practices/02-integration/workbuddy-user-installation/article.html">
+      <h3 class="sls-starops-card__title">把 STAROps 接入 Agent 工作台</h3>
+      <p class="sls-starops-card__desc">把 STAROps 诊断带进用户已有的 Agent 工作台：官方 Skill 负责调用契约，WorkBuddy 负责自然语言安装与本地执行，真实任务负责验收。</p>
       <span class="sls-starops-card__cta">查看文档</span>
     </a>
   </div>
