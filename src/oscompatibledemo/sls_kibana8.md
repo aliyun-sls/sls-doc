@@ -55,7 +55,7 @@ SLS_ACCESS_KEY_SECRET=xxx
 #SLS_LOGSTORE_FILTERS="access*" # 可选，过滤哪些logstore自动创建index pattern，多个index pattern用逗号分隔，比如 "access*,error*"，注意加上双引号
 #KIBANA_SPACE=default # 可选，指定索引模式（index pattern）创建在哪个space下， 不存在则自动创建。
 
-# 如果有更多project，可以继续加； 注意超过6个的话，docker-compose.yml中引用也要加
+# 如果有更多project，可以继续加；compose 已内置 255 个 project 引用（默认 + 编号 2~255），直接在 .env 增加对应变量即可
 #SLS_ENDPOINT2=cn-huhehaote.log.aliyuncs.com
 #SLS_PROJECT2=etl-dev2
 #SLS_ACCESS_KEY_ID2=xxx
