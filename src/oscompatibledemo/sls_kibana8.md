@@ -8,7 +8,7 @@
 
 ## 版本说明
 
-本文提供的 compose 文件默认使用 **Kibana / Elasticsearch 8.19.26 + kproxy 2.1.11**：
+本文提供的 compose 文件默认使用 **Kibana / Elasticsearch 8.19.26 + kproxy 2.1.12**：
 
 * 8.19.26 已包含 Elastic 官方对 CVE-2026-78592、CVE-2026-78608 等 Kibana 安全漏洞的修复（修复分别自 8.19.16、8.19.21 起）。7.17 系列已停止维护，官方不再为上述漏洞提供 7.x 修复版本，建议新部署直接使用 8.19.x。
 * **版本耦合**：Kibana 8.x 要求本地 Elasticsearch 的版本不低于 Kibana 的 minor 版本（如 Kibana 8.19 需要 ES >= 8.19）。升级时请**同时修改 compose 中 `es`、`setup`、`kibana` 三个服务的镜像版本**，只升 Kibana 会导致启动失败。

@@ -12,7 +12,7 @@ Kibana 9 的**查询、分析、Dashboard 主链路已验证可用**（9.5.6 + k
 
 ## 版本说明
 
-本文提供的 compose 文件默认使用 **Kibana / Elasticsearch 9.5.6 + kproxy 2.1.11**：
+本文提供的 compose 文件默认使用 **Kibana / Elasticsearch 9.5.6 + kproxy 2.1.12**：
 
 * **版本耦合**：Kibana 9.x 要求本地 Elasticsearch 的版本不低于 Kibana 的 minor 版本（如 Kibana 9.5 需要 ES >= 9.5）。升级时请**同时修改 compose 中 `es`、`setup`、`kibana` 三个服务的镜像版本**，只升 Kibana 会导致启动失败。
 * 镜像中已预置 Kibana 9 所需的两项适配（与 Kibana 8 相同），无需手工配置：
