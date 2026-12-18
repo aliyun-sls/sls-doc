@@ -46,7 +46,7 @@ services:
       # TODO 这里的./data目录需要提前建立, 确认已经mkdir data && chmod 777 data
       - ./data:/usr/share/elasticsearch/data
   kproxy:
-    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.4
+    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.12
     depends_on:
       - es
     environment:
@@ -117,7 +117,7 @@ services:
 
   # 这个服务组件是可选的，作用是自动创建kibana index pattern
   index-patterner:
-    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.4
+    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.12
     command: /usr/bin/python3 -u /workspace/create_index_pattern.py
     depends_on:
       - kibana
