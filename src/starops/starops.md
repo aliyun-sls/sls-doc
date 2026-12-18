@@ -242,6 +242,11 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
       <p class="sls-starops-card__desc">把多个产品的巡检结果汇总成一份报告：先校验来源与覆盖，再按资源关系把同一异常合并成一件待处理事项。</p>
       <span class="sls-starops-card__cta">查看文档</span>
     </a>
+    <a class="sls-starops-card" href="/doc/starops/practices/04-scenario/cross-cloud-inspection/article.html">
+      <h3 class="sls-starops-card__title">跨云场景下的智能运维</h3>
+      <p class="sls-starops-card__desc">多云场景的可观测数据分散在不同云和账号：用同一份证据契约组织跨云对象与证据，形成可比较的巡检报告，再交给长期任务周期执行。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
   </div>
 </section>
 
