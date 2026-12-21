@@ -1,10 +1,10 @@
 # Docker compose方式
 
-1. 在服务器执行以下命令，创建一个名为sls-opensearch的新目录，在sls-opensearch目录下创建一个名为data子目录。更改data目录的权限，确保OpenSearch容器具有对该目录的读、写和执行权限。
+1. 在服务器执行以下命令，创建一个名为sls-kibana的新目录，在sls-kibana目录下创建一个名为data子目录。更改data目录的权限，确保Elasticsearch容器具有对该目录的读、写和执行权限。
 
 ```
-mkdir sls-opensearch
-cd sls-opensearch
+mkdir sls-kibana
+cd sls-kibana
 
 mkdir data
 chmod 777 data 
@@ -19,11 +19,12 @@ SLS_PROJECT=etl-dev-7494ab****
 SLS_ACCESS_KEY_ID=xxx
 SLS_ACCESS_KEY_SECRET=xxx
 # ECS_ROLE_NAME="" # 如果使用ecs ram角色的方式访问，这里填具体ecs ram角色名
+# TARGET_ROLE_ARN="" # 目标账号的arn，结合ECS_ROLE_NAME角色扮演到另外账号下访问
 #SLS_PROJECT_ALIAS=etl-dev # 可选，如果觉得SLS_PROJECT名字太长，可以设置一下别名
 #SLS_LOGSTORE_FILTERS="access*" # 可选，过滤哪些logstore自动创建index pattern，多个index pattern用逗号分隔，比如 "access*,error*"，注意加上双引号
 #KIBANA_SPACE=default # 可选，指定索引模式（index pattern）创建在哪个space下， 不存在则自动创建。
 
-# 如果有更多project，可以继续加； 注意超过6个的话，docker-compose.yml中引用也要加
+# 如果有更多project，可以继续加；compose 已内置 255 个 project 引用（默认 + 编号 2~255），直接在 .env 增加对应变量即可
 #SLS_ENDPOINT2=cn-huhehaote.log.aliyuncs.com
 #SLS_PROJECT2=etl-dev2
 #SLS_ACCESS_KEY_ID2=xxx
