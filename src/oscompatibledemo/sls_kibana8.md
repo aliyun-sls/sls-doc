@@ -8,7 +8,7 @@
 
 ## 版本说明
 
-本文提供的 compose 文件默认使用 **Kibana / Elasticsearch 8.19.26 + kproxy 2.1.11**：
+本文提供的 compose 文件默认使用 **Kibana / Elasticsearch 8.19.26 + kproxy 2.1.12**：
 
 * 8.19.26 已包含 Elastic 官方对 CVE-2026-78592、CVE-2026-78608 等 Kibana 安全漏洞的修复（修复分别自 8.19.16、8.19.21 起）。7.17 系列已停止维护，官方不再为上述漏洞提供 7.x 修复版本，建议新部署直接使用 8.19.x。
 * **版本耦合**：Kibana 8.x 要求本地 Elasticsearch 的版本不低于 Kibana 的 minor 版本（如 Kibana 8.19 需要 ES >= 8.19）。升级时请**同时修改 compose 中 `es`、`setup`、`kibana` 三个服务的镜像版本**，只升 Kibana 会导致启动失败。
@@ -55,7 +55,7 @@ SLS_ACCESS_KEY_SECRET=xxx
 #SLS_LOGSTORE_FILTERS="access*" # 可选，过滤哪些logstore自动创建index pattern，多个index pattern用逗号分隔，比如 "access*,error*"，注意加上双引号
 #KIBANA_SPACE=default # 可选，指定索引模式（index pattern）创建在哪个space下， 不存在则自动创建。
 
-# 如果有更多project，可以继续加； 注意超过6个的话，docker-compose.yml中引用也要加
+# 如果有更多project，可以继续加；compose 已内置 255 个 project 引用（默认 + 编号 2~255），直接在 .env 增加对应变量即可
 #SLS_ENDPOINT2=cn-huhehaote.log.aliyuncs.com
 #SLS_PROJECT2=etl-dev2
 #SLS_ACCESS_KEY_ID2=xxx

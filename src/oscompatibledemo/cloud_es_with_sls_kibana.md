@@ -93,8 +93,8 @@ SLS_ACCESS_KEY_SECRET=xxx
 ```
 services:
   kproxy:
-    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.5
-    #image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.5-arm64
+    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.12
+    #image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.12-arm64
     depends_on:
       - es
     environment:
@@ -166,8 +166,8 @@ services:
 
   # 这个服务组件是可选的，作用是自动创建kibana index pattern
   index-patterner:
-    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.5
-    #image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.5-arm64
+    image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.12
+    #image: sls-registry.cn-hangzhou.cr.aliyuncs.com/kproxy/kproxy:2.1.12-arm64
     command: /usr/bin/python3 -u /workspace/create_index_pattern.py
     depends_on:
       - kibana
