@@ -36,7 +36,7 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
   </button>
   <button class="sls-starops-scene-card" type="button" data-group="integration" aria-pressed="false">
     <span class="sls-starops-scene-card__title">集成扩展</span>
-    <span class="sls-starops-scene-card__desc">先建立数字员工组织与权限边界，再把自建系统、内网服务和本地代码接进来，逐步接出去到 IM、跨账号与 Agent 工作台。</span>
+    <span class="sls-starops-scene-card__desc">先建组织与权限边界，再把自建系统、内网服务、本地代码和 AppStack 发布记录接进来，逐步接出去到 IM、报告交付、跨账号、Agent 工作台、MCP 接入与 Qoder Desktop 诊断。</span>
     <span class="sls-starops-scene-card__cta">查看实践</span>
   </button>
   <button class="sls-starops-scene-card" type="button" data-group="keypoint" aria-pressed="false">
@@ -137,6 +137,11 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
       <p class="sls-starops-card__desc">把运行日志与本地代码工作副本接进同一次调查，从连接报错追到代码里配置的来源，再回到运行实例核对。</p>
       <span class="sls-starops-card__cta">查看文档</span>
     </a>
+    <a class="sls-starops-card" href="/doc/starops/practices/02-integration/appstack-release-records/article.html">
+      <h3 class="sls-starops-card__title">用 STAROps 追溯云效 AppStack 发布</h3>
+      <p class="sls-starops-card__desc">使用云效 AppStack 交付应用时，用只读云效 MCP 与建模补齐应用交付上下文，把代码提交、部署版本与线上镜像对上，并固化为固定周期巡检。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
     <a class="sls-starops-card" href="/doc/starops/practices/02-integration/im-integration/article.html">
       <h3 class="sls-starops-card__title">把数字员工接进 IM 协作工具</h3>
       <p class="sls-starops-card__desc">扫码创建或绑定已有应用、手动配置填自建凭据两条接入路径，接入后的配对准入、群上下文作用域与操作确认，把协作通道真正管住。</p>
@@ -153,8 +158,18 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
       <span class="sls-starops-card__cta">查看文档</span>
     </a>
     <a class="sls-starops-card" href="/doc/starops/practices/02-integration/workbuddy-user-installation/article.html">
-      <h3 class="sls-starops-card__title">把 STAROps 接入 Agent 工作台</h3>
+      <h3 class="sls-starops-card__title">用 STAROps Skill 把诊断能力带进 WorkBuddy 工作台</h3>
       <p class="sls-starops-card__desc">把 STAROps 诊断带进用户已有的 Agent 工作台：官方 Skill 负责调用契约，WorkBuddy 负责自然语言安装与本地执行，真实任务负责验收。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
+    <a class="sls-starops-card" href="/doc/starops/practices/02-integration/starops-mcp-integration/article.html">
+      <h3 class="sls-starops-card__title">用 STAROps MCP 将工具面接入 Harness 工作流</h3>
+      <p class="sls-starops-card__desc">STAROps MCP 将数字员工、Thread、Mission、Artifact 等对象及其操作开放给 Harness，把工具调用转化为由标识串联、权限约束、状态可确认的工作流。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
+    <a class="sls-starops-card" href="/doc/starops/practices/02-integration/qoder-desktop-integration/article.html">
+      <h3 class="sls-starops-card__title">STAROps 在 Qoder Desktop 中的插件化交付</h3>
+      <p class="sls-starops-card__desc">Qoder Desktop 插件承担运行、调用与 Thread 绑定，用户在 IDE 内发起诊断、同会话追问并打开控制台报告，身份与范围仍由自己决定。</p>
       <span class="sls-starops-card__cta">查看文档</span>
     </a>
   </div>
