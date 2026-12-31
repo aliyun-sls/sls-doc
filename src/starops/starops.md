@@ -172,6 +172,11 @@ import StaropsPracticeFilter from '@theme/src/components/StaropsPracticeFilter.v
       <p class="sls-starops-card__desc">Qoder Desktop 插件承担运行、调用与 Thread 绑定，用户在 IDE 内发起诊断、同会话追问并打开控制台报告，身份与范围仍由自己决定。</p>
       <span class="sls-starops-card__cta">查看文档</span>
     </a>
+    <a class="sls-starops-card" href="/doc/starops/practices/02-integration/starops-console-integration/article.html">
+      <h3 class="sls-starops-card__title">STAROps 控制台接入与功能抉择</h3>
+      <p class="sls-starops-card__desc">自有产品引入 STAROPS 控制台时，应按用户任务选择调查结果、协作任务或持续工作台，并明确引入范围、产品取舍与宿主责任。</p>
+      <span class="sls-starops-card__cta">查看文档</span>
+    </a>
   </div>
 </section>
 
