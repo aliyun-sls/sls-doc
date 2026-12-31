@@ -30,6 +30,7 @@ function getSidebar() {
         { text: '用 STAROps Skill 把诊断能力带进 WorkBuddy 工作台', link: '/starops/practices/02-integration/workbuddy-user-installation/article' },
         { text: '用 STAROps MCP 将工具面接入 Harness 工作流', link: '/starops/practices/02-integration/starops-mcp-integration/article' },
         { text: 'STAROps 在 Qoder Desktop 中的插件化交付', link: '/starops/practices/02-integration/qoder-desktop-integration/article' },
+        { text: 'STAROps 控制台接入与功能抉择', link: '/starops/practices/02-integration/starops-console-integration/article' },
       ],
     },
     {
